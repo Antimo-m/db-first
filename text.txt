@@ -1,0 +1,14 @@
+//Tabella Auto usate
+
+
+ID (INT AUTO_INCREMENT  PRIMARY_KEY )
+Tipo_Veicolo (VARCHAR (255))
+Marca (VARCHAR(255))
+modello (VARCHAR(255))
+prezzo (DECIMAL 9,2) 999999,00
+km (INT)
+anno (YEAR)
+carburante (VARCHAR(255))
+stato (TINYINT)
+descrizone (TEXT)
+created_at (TIMESTAMP)
